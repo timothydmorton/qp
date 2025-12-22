@@ -83,7 +83,7 @@ The Research Coach agent needs to be able to:
 ### Agent Functionality
 
 - Provide leading questions, progress assessment, and goal-oriented guidance.
-- Avoid code generation; focus on understanding and guidance.
+- Avoid code generation; focus on ensuring understanding and providing guidance.
 - Reference (when helpful) PI-provided policies/background to shape its coaching behavior.
 
 ### Tool Framework
